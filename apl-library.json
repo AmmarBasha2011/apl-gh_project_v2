@@ -1,0 +1,20 @@
+{
+  "name": "gh_project_v2",
+  "package": "gh-project-v2",
+  "version": "1.0.0",
+  "title": "مكتبة gh_project_v2 — مكتبة gh_project_v2 للغة APL للغة APL",
+  "description": "مكتبة gh_project_v2 للغة APL. كلمات عربية للغة APL تلف حزمة gh_project_v2.",
+  "entry": "gh_project_v2_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "gh-project-v2"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "gh_project_v2"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-gh_project_v2"
+}
