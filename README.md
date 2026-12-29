@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة gh_project_v2 للغة APL
 
 مكتبة gh_project_v2 للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `gh_project_v2`.
